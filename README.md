@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello world, I'm Vancouver171 💡
 
-<!--
-**Vancouver171/Vancouver171** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer. Thinking in code.
 
-Here are some ideas to get you started:
+> Sup, I'm a systems programmer. Currently learning Lua. Into thrifting. Speaks Korean. 🔐 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🔭 Currently building a browser extension
+- 🌱 Learning Spanish and Finnish
+- 💬 Ask me about Linux
+- 🗣️ Learning Thai
+
+### Tech I use
+
+- Swift
+- Rust & WebAssembly
+- JavaScript & Node.js
+- Go & Docker
+- TypeScript
+- HTML & CSS
+- Go
+
+_Have a good one!_
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
